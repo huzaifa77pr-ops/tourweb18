@@ -1,0 +1,73 @@
+.hero {
+  position: relative;
+  min-height: 130vh;
+  background-image: url("./nature.jpg");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+
+  border-bottom-left-radius: 300px;
+  overflow: hidden;
+
+  padding-top: 84px;
+}
+
+.heroOverlay {
+  position: absolute;
+  inset: 0;
+  background: rgba(0,0,0,0.70);
+}
+
+.heroContent {
+  position: relative;
+  z-index: 2;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 90px 24px 0;
+  color: #fff;
+}
+
+.heroTitle {
+  font-size: 60px;
+  line-height: 1.05;
+  font-weight: 900;
+}
+
+.accent { color: var(--accent); }
+
+.heroDesc {
+  margin-top: 18px;
+  font-size: 18px;
+  line-height: 1.5;
+  color: rgba(255,255,255,0.88);
+}
+
+.cta {
+  margin-top: 28px;
+  background: var(--accent);
+  border: none;
+  padding: 14px 32px;
+  border-radius: 4px;
+  font-size: 16px;
+  font-weight: 700;
+  color: #111;
+  cursor: pointer;
+}
+
+@media (max-width: 1000px) {
+  .brandText { font-size: 32px; }
+  .heroTitle { font-size: 52px; }
+}
+
+@media (max-width: 900px) {
+  .navLinks { display: none; }
+  .hamburger { display: grid; }
+  .mobileMenu { display: block; }
+}
+
+@media (max-width: 520px) {
+  .navInner { padding: 14px 16px; }
+  .heroContent { padding: 70px 16px 0; }
+  .heroTitle { font-size: 38px; }
+  .heroDesc { font-size: 15px; }
+}

@@ -1,0 +1,119 @@
+.testimonials {
+  background: #ffffff;
+  padding: 100px 0 110px;
+}
+
+.testimonialsInner {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 24px;
+}
+
+.testimonialsHead {
+  text-align: center;
+  margin-bottom: 60px;
+}
+
+.testimonialsTitle {
+  font-size: 54px;
+  font-weight: 900;
+  color: #2f3b4a;
+}
+
+.testimonialsDesc {
+  margin-top: 14px;
+  font-size: 16px;
+  color: #6a7686;
+  line-height: 1.7;
+}
+
+.testimonialSlider {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 44px;
+}
+
+.tCard {
+  background: #fff;
+  border-radius: 18px;
+  padding: 44px 44px 40px;
+  box-shadow: 0 22px 55px rgba(22, 32, 44, 0.08);
+  position: relative;
+}
+
+.tTop {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+}
+
+.tAvatar {
+  width: 60px;
+  height: 60px;
+  border-radius: 12px;
+  object-fit: cover;
+}
+
+.tQuotes {
+  display: flex;
+  gap: 6px;
+  font-size: 44px;
+  color: var(--accent);
+  line-height: 1;
+}
+
+.tName {
+  margin-top: 18px;
+  font-size: 20px;
+  font-weight: 900;
+  color: #2f3b4a;
+  text-align: center;
+}
+
+.tRole {
+  margin-top: 6px;
+  font-size: 14px;
+  color: #9aa5b1;
+  text-align: center;
+}
+
+.tText {
+  margin-top: 18px;
+  font-size: 16px;
+  line-height: 1.8;
+  color: #6a7686;
+  text-align: center;
+}
+
+.tDots {
+  margin-top: 42px;
+  display: flex;
+  justify-content: center;
+  gap: 12px;
+}
+
+.dot {
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  border: 2px solid var(--accent);
+  background: transparent;
+  cursor: pointer;
+  padding: 0;
+}
+
+.dot.active {
+  background: var(--accent);
+}
+
+@media (max-width: 900px) {
+  .testimonialSlider {
+    grid-template-columns: 1fr;
+  }
+  .testimonialsTitle {
+    font-size: 40px;
+  }
+  .tCard {
+    padding: 36px 26px;
+  }
+}

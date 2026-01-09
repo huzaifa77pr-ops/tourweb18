@@ -1,0 +1,188 @@
+:root {
+  --accent: #f2c400;
+  --dark: #111;
+  --text: #fff;
+}
+
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+body { font-family: Arial, Helvetica, sans-serif; }
+
+.page { min-height: 100vh; }
+
+.page{
+  padding-top: 90px;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+.footer{
+  background: #3e4a56;
+  padding: 80px 0 40px;
+  color: #fff;
+}
+
+.footerInner{
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 24px;
+}
+
+.footerGrid{
+  display: grid;
+  grid-template-columns: 1.3fr 0.8fr 0.9fr 1.2fr;
+  gap: 46px;
+  align-items: start;
+}
+
+.fBrand{
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  text-decoration: none;
+  color: #fff;
+  margin-bottom: 16px;
+}
+
+.fBrandIcon{
+  color: var(--accent);
+  display: inline-flex;
+}
+
+.fBrandText{
+  font-size: 44px;
+  font-weight: 900;
+  letter-spacing: .2px;
+}
+
+.fText{
+  color: rgba(255,255,255,0.85);
+  line-height: 1.8;
+  font-size: 16px;
+  max-width: 380px;
+  margin: 0;
+}
+
+.fText.small{
+  max-width: 420px;
+  margin-bottom: 18px;
+}
+
+.fSocial{
+  display: flex;
+  gap: 14px;
+  margin-top: 28px;
+}
+
+.fIcon{
+  width: 44px;
+  height: 44px;
+  border-radius: 6px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  color: #fff;
+  text-decoration: none;
+}
+
+.fIcon.fb{ background:#3b5998; }
+.fIcon.tw{ background:#55acee; }
+.fIcon.ig{ background:#e1306c; }
+.fIcon.in{ background:#0077b5; }
+
+.fTitle{
+  font-size: 26px;
+  font-weight: 900;
+  margin: 10px 0 22px;
+}
+
+.fList{
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: grid;
+  gap: 16px;
+}
+
+.fList a{
+  color: rgba(255,255,255,0.92);
+  text-decoration: none;
+  font-size: 18px;
+}
+
+.fList a:hover{
+  color: var(--accent);
+}
+
+.fNews{
+  margin-top: 18px;
+  background: #fff;
+  border-radius: 6px;
+  overflow: hidden;
+  display: grid;
+  grid-template-columns: 1fr 52px;
+  align-items: center;
+  max-width: 430px;
+}
+
+.fInput{
+  border: none;
+  outline: none;
+  padding: 16px 18px;
+  font-size: 16px;
+}
+
+.fSend{
+  border: none;
+  cursor: pointer;
+  height: 100%;
+  background: var(--accent);
+  color: #fff;
+  font-size: 22px;
+  font-weight: 900;
+}
+
+.fBottom{
+  margin-top: 70px;
+  text-align: center;
+  color: rgba(255,255,255,0.6);
+  font-size: 16px;
+}
+
+.fBottom span{
+  color: var(--accent);
+  font-weight: 800;
+}
+
+@media (max-width: 1050px){
+  .footerGrid{
+    grid-template-columns: 1fr 1fr;
+    gap: 34px;
+  }
+  .fBrandText{ font-size: 38px; }
+}
+
+@media (max-width: 650px){
+  .footerGrid{
+    grid-template-columns: 1fr;
+  }
+  .fBottom{
+    margin-top: 50px;
+  }
+}

@@ -1,0 +1,22 @@
+.scrollTopBtn {
+  position: fixed;
+  bottom: 30px;
+  right: 30px;
+  width: 45px;
+  height: 45px;
+  background: #f5c400; /* yellow */
+  color: #000;
+  border: none;
+  border-radius: 8px;
+  font-size: 22px;
+  cursor: pointer;
+  z-index: 9999;
+  box-shadow: 0 6px 15px rgba(0, 0, 0, 0.25);
+  transition: all 0.3s ease;
+}
+
+.scrollTopBtn:hover {
+  background: #000;
+  color: #f5c400;
+  transform: translateY(-5px);
+}

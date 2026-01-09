@@ -1,0 +1,154 @@
+:root{
+  --yellow:#f1c40f;
+  --dark:#0f1a24;
+  --text:#1f2a37;
+}
+
+/* Sticky navbar */
+.navbar{
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  z-index: 9999;
+  transition: background .25s ease, box-shadow .25s ease, color .25s ease;
+}
+
+/* Top state (hero pe) */
+.navbar--top{
+  background: transparent;
+  color: #fff;
+}
+
+/* Scrolled state (white) */
+.navbar--scrolled{
+  background: #fff;
+  color: var(--text);
+  box-shadow: 0 10px 25px rgba(15, 23, 42, 0.08);
+}
+
+.navInner{
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 18px 22px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 18px;
+}
+
+.brand{
+  display:flex;
+  align-items:center;
+  gap:12px;
+  text-decoration:none;
+  color: inherit;
+}
+
+.brandIcon{
+  color: var(--yellow);
+  display:flex;
+}
+
+.brandText{
+  font-size: 40px;
+  font-weight: 800;
+  letter-spacing: .2px;
+}
+
+/* Links */
+.navLinks{
+  display:flex;
+  align-items:center;
+  gap: 26px;
+}
+
+.navA{
+  position: relative;
+  text-decoration:none;
+  color: inherit;
+  font-size: 18px;
+  font-weight: 500;
+  padding: 8px 2px;
+  transition: color .2s ease;
+}
+
+/* yellow line (hover + active) */
+.navA::after{
+  content:"";
+  position:absolute;
+  left: 0;
+  right: 0;
+  bottom: -10px;
+  height: 3px;
+  background: var(--yellow);
+  transform: scaleX(0);
+  transform-origin: left;
+  transition: transform .22s ease;
+}
+
+.navA:hover::after,
+.navA.active::after{
+  transform: scaleX(1);
+}
+
+.navA.active{
+  color: var(--yellow);
+}
+
+/* Hamburger */
+.hamburger{
+  display:none;
+  width: 44px;
+  height: 44px;
+  border: 0;
+  background: transparent;
+  cursor: pointer;
+  padding: 10px;
+}
+
+.hamburger span{
+  display:block;
+  height: 2px;
+  background: currentColor;
+  margin: 6px 0;
+  transition: transform .2s ease, opacity .2s ease;
+}
+
+.hamburger.isOpen span:nth-child(1){ transform: translateY(8px) rotate(45deg); }
+.hamburger.isOpen span:nth-child(2){ opacity: 0; }
+.hamburger.isOpen span:nth-child(3){ transform: translateY(-8px) rotate(-45deg); }
+
+/* Mobile menu */
+.mobileMenu{
+  display:none;
+  background: #fff;
+  color: var(--text);
+  border-top: 1px solid rgba(15, 23, 42, 0.08);
+  max-height: 0;
+  overflow: hidden;
+  transition: max-height .25s ease;
+}
+
+.mobileMenu--open{
+  max-height: 420px;
+}
+
+.mobileLinks{
+  display:flex;
+  flex-direction: column;
+  padding: 10px 22px 18px;
+  gap: 14px;
+}
+
+.mobileLinks .navA::after{
+  bottom: -6px;
+}
+
+/* Responsive */
+@media (max-width: 900px){
+  .navLinks{ display:none; }
+  .hamburger{ display:block; }
+  .mobileMenu{ display:block; }
+  .brandText{ font-size: 34px; }
+}

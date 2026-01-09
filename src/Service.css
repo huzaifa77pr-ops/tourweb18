@@ -1,0 +1,109 @@
+.services {
+  background: #ffffff; 
+  padding: 95px 0 110px;
+}
+
+.servicesInner {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 24px;
+}
+
+.servicesHead {
+  text-align: center;
+  margin-bottom: 55px;
+}
+
+.servicesTitle {
+  font-size: 54px;
+  font-weight: 900;
+  color: #2f3b4a;
+}
+
+.servicesDesc {
+  margin-top: 14px;
+  font-size: 16px;
+  line-height: 1.7;
+  color: #6a7686;
+}
+
+.servicesGrid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 34px;
+}
+
+.sCard {
+  background: #f9fbfe;
+  border-radius: 8px;
+  padding: 42px 28px;
+  text-align: center;
+  box-shadow: 0 18px 40px rgba(22, 32, 44, 0.06);
+}
+
+.sIcon {
+  width: 86px;
+  height: 86px;
+  margin: 0 auto 18px;
+  border-radius: 50%;
+  border: 2px solid var(--accent);
+  display: grid;
+  place-items: center;
+  color: var(--accent);
+}
+
+.sCard h3 {
+  font-size: 26px;
+  font-weight: 900;
+  color: #2f3b4a;
+  margin-top: 6px;
+}
+
+.sCard p {
+  margin-top: 14px;
+  font-size: 16px;
+  line-height: 1.7;
+  color: #6a7686;
+}
+
+@media (max-width: 1100px) {
+  .servicesGrid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .servicesTitle {
+    font-size: 44px;
+  }
+}
+
+@media (max-width: 560px) {
+  .services {
+    padding: 70px 0 85px;
+  }
+  .servicesGrid {
+    grid-template-columns: 1fr;
+  }
+  .servicesTitle {
+    font-size: 34px;
+  }
+  .sCard {
+    padding: 36px 22px;
+  }
+}
+.sCard {
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+  cursor: pointer;
+}
+
+.sIcon {
+  transition: background 0.25s ease, color 0.25s ease;
+}
+
+.sCard:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 22px 45px rgba(22, 32, 44, 0.12);
+}
+
+.sCard:hover .sIcon {
+  background: var(--accent);   
+  color: #ffffff;              
+}

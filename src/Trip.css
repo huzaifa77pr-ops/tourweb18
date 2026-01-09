@@ -1,0 +1,143 @@
+.packages {
+  background: #f6f9fc;
+  padding: 95px 0;
+}
+
+.packagesInner {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 24px;
+}
+
+.packagesHead {
+  text-align: center;
+  margin-bottom: 50px;
+}
+
+.packagesTitle {
+  font-size: 54px;
+  font-weight: 900;
+  color: #2f3b4a;
+}
+
+.packagesDesc {
+  margin-top: 14px;
+  font-size: 16px;
+  line-height: 1.7;
+  color: #6a7686;
+}
+
+.packagesGrid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 34px;
+}
+
+.pCard {
+  background: transparent;
+    cursor: pointer;
+}
+
+.pImg {
+  position: relative;
+  overflow: hidden;
+  border-radius: 8px 8px 0 0;
+}
+
+.pImg img {
+  width: 100%;
+  height: 260px;
+  object-fit: cover;
+  display: block;
+  transform: scale(1.02);
+  transition: transform 0.35s ease;
+}
+
+.pBook {
+  position: absolute;
+  right: 18px;
+  bottom: 16px;
+  background: #fff;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 999px;
+  font-weight: 700;
+  cursor: pointer;
+  color: #2f3b4a;
+  box-shadow: 0 12px 30px rgba(0,0,0,0.12);
+}
+
+.pBody {
+  background: #fff;
+  padding: 22px 22px;
+  border-radius: 0 0 10px 10px;
+  box-shadow: 0 18px 40px rgba(22, 32, 44, 0.08);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 14px;
+  transition: background 0.25s ease, color 0.25s ease;
+}
+
+.pBody h3 {
+  font-size: 22px;
+  color: #2f3b4a;
+  font-weight: 800;
+  transition: color 0.25s ease;
+}
+
+.pBody p {
+  margin-top: 8px;
+  font-size: 16px;
+  color: #7a8796;
+  transition: color 0.25s ease;
+}
+
+.pArrow {
+  width: 46px;
+  height: 46px;
+  border-radius: 50%;
+  background: var(--accent);
+  display: grid;
+  place-items: center;
+  color: #111;
+  font-size: 30px;
+  font-weight: 900;
+}
+
+.pCard:hover .pBody {
+  background: var(--accent);
+}
+
+.pCard:hover .pBody h3,
+.pCard:hover .pBody p {
+  color: #111;
+}
+
+.pCard:hover .pImg img {
+  transform: scale(1.08);
+}
+
+@media (max-width: 1050px) {
+  .packagesGrid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .packagesTitle {
+    font-size: 44px;
+  }
+}
+
+@media (max-width: 620px) {
+  .packages {
+    padding: 70px 0;
+  }
+  .packagesGrid {
+    grid-template-columns: 1fr;
+  }
+  .packagesTitle {
+    font-size: 34px;
+  }
+  .pImg img {
+    height: 230px;
+  }
+}

@@ -1,0 +1,114 @@
+.contact{
+  background:#ffffff;
+  padding: 95px 0 120px;
+}
+
+.contactInner{
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 24px;
+}
+
+.contactHead{
+  text-align:center;
+  margin-bottom: 60px;
+}
+
+.contactTitle{
+  font-size: 54px;
+  font-weight: 900;
+  color:#2f3b4a;
+}
+
+.contactDesc{
+  margin-top: 14px;
+  font-size: 16px;
+  line-height: 1.7;
+  color:#6a7686;
+}
+
+.contactForm{
+  margin-top: 30px;
+}
+
+.contactGrid{
+  display:grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 26px 28px;
+  align-items: start;
+}
+
+.cInput, .cSelect, .cTextarea{
+  width:100%;
+  border: 2px solid #e6e6e6;
+  border-radius: 999px;
+  padding: 18px 26px;
+  font-size: 16px;
+  outline:none;
+  background:#fff;
+  color:#2f3b4a;
+}
+
+.cTextarea{
+  grid-column: 1 / -1;
+  border-radius: 26px;
+  padding: 22px 26px;
+  resize: none;
+  min-height: 240px;
+}
+
+.cInput:focus, .cSelect:focus, .cTextarea:focus{
+  border-color: var(--accent);
+}
+
+.selectWrap{
+  position: relative;
+  width: 100%;
+}
+
+.cSelect{
+  appearance: none;
+  -webkit-appearance: none;
+  -moz-appearance: none;
+  padding-right: 56px;
+  color: #6a7686;
+}
+
+.cSelect:valid{
+  color:#2f3b4a;
+}
+
+.selectArrow{
+  position:absolute;
+  right: 22px;
+  top: 50%;
+  transform: translateY(-50%);
+  pointer-events: none;
+  color:#6a7686;
+  font-size: 18px;
+}
+
+.contactBtn{
+  margin-top: 26px;
+  padding: 16px 46px;
+  border: none;
+  border-radius: 999px;
+  background: var(--accent);
+  color: #fff;
+  font-weight: 800;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+.contactBtn:hover{
+  filter: brightness(0.95);
+}
+
+@media (max-width: 900px){
+  .contactGrid{
+    grid-template-columns: 1fr;
+  }
+  .contactTitle{
+    font-size: 40px;
+  }
+}
